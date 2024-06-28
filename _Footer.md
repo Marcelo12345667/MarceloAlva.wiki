@@ -1,0 +1,1 @@
+this is footer and the sun is indeed about 865,000 miles long
